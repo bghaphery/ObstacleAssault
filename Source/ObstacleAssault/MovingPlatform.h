@@ -23,17 +23,6 @@ public:
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 
-	// UPROPERTY(EditAnywhere)
-	// float MemberFloat = 10.0f;
-
-	// UPROPERTY(VisibleAnywhere)
-	// int MemberInt = 5;
-
-	// Creating vector to teleport platform
-	// to different location.
-	//UPROPERTY(EditAnywhere)
-	//FVector MyVector = FVector(-1420.0f, -1560.0f, 240.0f);
-
 	void MovePlatform(float DeltaTime);
 
 	void RotatePlatform(float DeltaTime);
